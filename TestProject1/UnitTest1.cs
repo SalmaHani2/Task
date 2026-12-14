@@ -14,17 +14,17 @@
             //assert
             Assert.Equal(p, e);
         }
-        //[Fact]
-        //public void FizzBuzzDetector_ReturnsCorrectOutputForInput()
-        //{
-        //    //arrange
-        //    string input = "Mary had a little lamb Little lamb";
-        //    string expectedOutput = "Mary had Fizz little Buzz Fizz lamb";
-        //    //act
-        //    string actualOutput = FizzBuzzDetector(input);
-        //    //assert
-        //    Assert.Equal(expectedOutput, actualOutput);
-        //}
+        [Fact]
+        public void FizzBuzzDetector_ReturnsCorrectOutputForInput()
+        {
+            //arrange
+            string input = "Mary had a little lamb Little lamb";
+            string expectedOutput = "Mary had Fizz little Buzz Fizz lamb";
+            //act
+            string actualOutput = FizzBuzzDetector(input);
+            //assert
+            Assert.Equal(expectedOutput, actualOutput);
+        }
 
         [Fact]
         public void CountWords_ReturnsCorrectCountForFizzBuzzWords()
@@ -49,19 +49,19 @@
             Assert.Equal(expectedCount, actualCount);
         }
 
-        //[Fact]
-        //public void FizzBuzzDetectorAndCountWords_IsWorkingTogether()
-        //{
-        //    //arrange
-        //    string input = "Mary had a little lamb Little lamb";
+        [Fact]
+        public void FizzBuzzDetectorAndCountWords_IsWorkingTogether()
+        {
+            //arrange
+            string input = "Mary had a little lamb Little lamb";
 
-        //    //act 
-        //    string actualOutput = FizzBuzzDetector(input);
-        //    int con = CountWords(input);
+            //act 
+            string actualOutput = FizzBuzzDetector(input);
+            int con = CountWords(actualOutput);
 
-        //    //assert
-        //    Assert.Equal(9, con);
-        //}
+            //assert
+            Assert.Equal(3,con);
+        }
 
 
         public static string FizzBuzzDetector(string input)
@@ -131,7 +131,7 @@
                 res += ss + " ";
             }
             
-            return res;
+            return res.Trim();
         }
         public static int CountWords(string input)
         {
